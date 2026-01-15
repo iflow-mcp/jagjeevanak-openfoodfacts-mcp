@@ -171,14 +171,13 @@ export function registerTools(server: McpServer): void {
 
   logger.info("Core OpenFoodFacts tools registered");
 
+  registerPriceTools(server);
   registerCategoryTools(server);
 
   registerNutritionTools(server);
 
   registerInsightsTools(server);
 
-  registerPriceTools(server);
-  registerPriceTools(server);
 
   logger.info("All OpenFoodFacts MCP tools registered successfully");
 }
